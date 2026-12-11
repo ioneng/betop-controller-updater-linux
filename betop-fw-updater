@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Entry launcher for BEITONG Native Linux Firmware Updater (GUI by default, or CLI subcommands)."""
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from betop_updater.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

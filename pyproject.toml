@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "betop-fw-updater"
+version = "0.1.0"
+description = "Native Linux GUI & CLI firmware updater for BEITONG (Betop) controllers and 2.4G dongles"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "cryptography>=41.0",
+    "PyQt6>=6.4",
+]
+
+[project.scripts]
+betop-fw-updater = "betop_updater.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["betop_updater*"]
