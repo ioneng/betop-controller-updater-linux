@@ -13,7 +13,7 @@ ln -sf "${REPO_DIR}/betop-fw-updater" "${BIN_DIR}/betop-fw-updater"
 cat > "${APP_DIR}/betop-fw-updater.desktop" <<EOF
 [Desktop Entry]
 Type=Application
-Name=BEITONG Firmware Updater
+Name=BEITONG Linux Firmware Updater
 Comment=Native Linux firmware updater for BEITONG controllers and 2.4G dongles
 Exec=${BIN_DIR}/betop-fw-updater gui
 Icon=input-gaming

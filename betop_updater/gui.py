@@ -224,7 +224,7 @@ class MainWindow(QMainWindow):
         self.flash_worker: Optional[FlashWorker] = None
         self._last_device_signature: Optional[tuple] = None
 
-        self.setWindowTitle(f"BEITONG Firmware Updater v{__version__}")
+        self.setWindowTitle(f"BEITONG Linux Firmware Updater v{__version__}")
         self.resize(780, 620)
         self._apply_theme()
         self._build_ui()
@@ -582,7 +582,7 @@ def launch_gui(
     fw_dir: Optional[pathlib.Path] = None,
 ) -> int:
     app = QApplication(sys.argv)
-    app.setApplicationName("BEITONG Firmware Updater")
+    app.setApplicationName("BEITONG Linux Firmware Updater")
     repo = (
         FirmwareRepository(cache_dir=cache_dir, extra_fw_dir=fw_dir)
         if cache_dir is not None

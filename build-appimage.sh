@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-APP_NAME="BEITONG_Firmware_Updater"
+APP_NAME="BEITONG_Linux_Firmware_Updater"
 VERSION="0.1.0"
 ARCH="x86_64"
 BUILD_DIR="$PROJECT_DIR/build/appimage"
@@ -123,7 +123,7 @@ cp "$APPDIR/betop-fw-updater.png" "$APPDIR/.DirIcon"
 cat > "$APPDIR/betop-fw-updater.desktop" <<'EOF'
 [Desktop Entry]
 Type=Application
-Name=BEITONG Firmware Updater
+Name=BEITONG Linux Firmware Updater
 Comment=Native Linux firmware updater for BEITONG controllers and 2.4G dongles
 Exec=AppRun
 Icon=betop-fw-updater
