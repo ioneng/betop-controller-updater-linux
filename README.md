@@ -2,6 +2,11 @@
 
 A standalone, **100% native Linux** GUI + CLI firmware updater for **BEITONG (Betop)** controllers and 2.4G wireless dongles — no Wine, Bottles, or Electron Game Hall required.
 
+> [!WARNING]
+> **Hardware Testing Scope:** Physical hardware testing has **only** been performed on the **BEITONG Kunpeng 50B (`KP50B`, `20bc:5133`)** controller (the model owned by the author).
+>
+> All other listed BEITONG controllers and 2.4G dongles (`KP50C`, `KP50D1`, `KP50D2`, `KP20`, `KP40`, and dongles) are implemented from the official protocol definitions and have **not** been flash-tested on real hardware. Always run **Verify Only (Dry Run)** (`betop-fw-updater update --dry-run`) first and flash untested models at your own risk.
+
 ## Features
 
 - **Native PyQt6 GUI** (`betop-fw-updater` or launch **BEITONG Firmware Updater** from your desktop application menu)
