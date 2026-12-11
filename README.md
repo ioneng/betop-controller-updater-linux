@@ -17,7 +17,7 @@ A standalone, **100% native Linux** GUI + CLI firmware updater for **BEITONG (Be
   - **Protocol 15 (Gamepad MCU)**: Two-stage RF MCU (`0x02`) + Main MCU (`0x01` via `20dd` bootloader) with SHA-256 and CRC16-XMODEM verification, plus automatic bootloader recovery if interrupted. Supported for **KP50B, KP50C, KP50D1, KP50D2, KP20, KP40**.
   - **Protocol 16 (2.4G Dongle MCU)**: Direct flash (`0x10`) with runtime SHA-256 and CRC16-XMODEM verification for **KP50B, KP50C, KP50D1, KP50D2, KP20, KP40**.
   - **Fail-closed safety**: Other recognized BEITONG models (e.g. KP40B/D/E, KP20D/EB, KP70/70C) are detected for version checking and safely refused for flashing until their protocols are verified.
-- **Built-in Linux XInput Mode Lock (`XUSB10`)**: Prevents KP-series controllers from timing out (~1.5s) and falling back to Nintendo Switch Pro mode (`057e:2009`).
+- **Built-in Linux XInput Mode Lock (`XUSB10`)**: Firmware flashing can **only** be performed while the controller is in XInput mode (`20bc:*`). On Linux, KP-series controllers time out after ~1.5s without the Windows `MSFT100`/`XUSB10` handshake and automatically fall back to Nintendo Switch Pro mode (`057e:2009`), where firmware updates are unavailable — the built-in mode lock keeps the controller in XInput mode so detection and flashing work reliably.
 
 ## Quick Setup
 
